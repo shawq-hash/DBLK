@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import org.fxmisc.richtext.InlineCssTextArea?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.DblkController"
+      styleClass="app-root"
+      spacing="12">
+
+    <padding>
+        <Insets top="14" right="14" bottom="14" left="14"/>
+    </padding>
+
+    <!-- TOP BAR -->
+    <HBox styleClass="topbar" alignment="CENTER_LEFT" spacing="10">
+        <Label text="DBLK" styleClass="app-title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="✕" onAction="#handleClose" styleClass="close-btn"/>
+    </HBox>
+
+    <!-- MAIN CARD -->
+    <VBox fx:id="card" styleClass="card" spacing="12">
+
+        <padding>
+            <Insets top="14" right="14" bottom="14" left="14"/>
+        </padding>
+
+        <!-- Folder row -->
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Button text="📁  Browse…"
+                    onAction="#handleBrowseFolder"
+                    styleClass="btn-secondary"/>
+
+            <Label text="Folder:" styleClass="muted"/>
+            <Label fx:id="selectedFolderLabel"
+                   text="(nije odabran)"
+                   styleClass="folder-path"
+                   HBox.hgrow="ALWAYS"/>
+        </HBox>
+
+        <!-- Reports row -->
+        <HBox spacing="10">
+            <Button text="X izvještaj"
+                    onAction="#handleXIzvjestaj"
+                    styleClass="btn-secondary"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="Z izvještaj"
+                    onAction="#handleZIzvjestaj"
+                    styleClass="btn-secondary"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="Periodični izvještaj"
+                    onAction="#handlePeriodicniIzvjestaj"
+                    styleClass="btn-secondary"
+                    HBox.hgrow="ALWAYS"/>
+        </HBox>
+
+
+        <!-- Primary action -->
+        <HBox spacing="10">
+            <Button text="Deblokada kase"
+                    onAction="#handleDeblokadaKase"
+                    styleClass="btn-primary"
+                    HBox.hgrow="ALWAYS"
+                    maxWidth="1.7976931348623157E308"/>
+
+            <Button text="🖨 Test štampe"
+                    onAction="#handleTestStampanja"
+                    styleClass="btn-primary-small"
+                    minWidth="150"/>
+        </HBox>
+
+
+
+        <!-- Status + Busy -->
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Status:" styleClass="muted"/>
+            <Label fx:id="statusLabel" text="Spremno." styleClass="status info" HBox.hgrow="ALWAYS"/>
+            <ProgressIndicator fx:id="busyIndicator"
+                               visible="false"
+                               managed="false"
+                               prefWidth="30"
+                               prefHeight="30"
+                               styleClass="busy"/>
+        </HBox>
+
+
+        <!-- Log -->
+        <VBox spacing="6">
+            <HBox alignment="CENTER_LEFT" spacing="8">
+                <Label text="Log" styleClass="section-title"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Copy" onAction="#handleCopyLog" styleClass="btn-secondary-small"/>
+                <Button text="Clear" onAction="#handleClearLog" styleClass="btn-secondary-small"/>
+                <Button text="Save…" onAction="#handleSaveLog" styleClass="btn-secondary-small"/>
+            </HBox>
+
+            <InlineCssTextArea fx:id="logArea"
+                               wrapText="true"
+                               editable="false"
+                               styleClass="log-rt"
+                               prefHeight="260"/>
+        </VBox>
+
+
+    </VBox>
+
+    <!-- Footer -->
+    <HBox alignment="CENTER_RIGHT">
+        <Label fx:id="lblFooter"
+               text="DBLK v1.0.0 © 2026 shawq (Mirzet Hukanovic)"
+               styleClass="footer-text"/>
+    </HBox>
+
+</VBox>

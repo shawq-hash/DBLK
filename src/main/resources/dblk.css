@@ -1,0 +1,302 @@
+/* ================= ROOT ================= */
+.app-root {
+    -fx-background-color: #f6f7fb;
+    -fx-padding: 14;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+/* ================= TOP BAR ================= */
+.topbar {
+    -fx-background-color: #111827;
+    -fx-padding: 10 12;
+    -fx-background-radius: 12;
+}
+
+.app-title {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.close-btn {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-min-width: 34;
+    -fx-min-height: 34;
+}
+
+.close-btn:hover {
+    -fx-background-color: #dc2626;
+}
+
+/* ================= CARD ================= */
+.card {
+    -fx-background-color: white;
+    -fx-padding: 16;
+    -fx-background-radius: 16;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 16;
+}
+
+/* ================= TEXT ================= */
+.muted {
+    -fx-text-fill: #6b7280;
+}
+
+.busy {
+    -fx-progress-color: #2563eb;
+    -fx-opacity: 1.0;
+}
+
+.folder-path {
+    -fx-text-fill: #1d4ed8;
+    -fx-font-weight: bold;
+    -fx-background-color: #e0e7ff;
+    -fx-padding: 4 8;
+    -fx-background-radius: 8;
+}
+
+.section-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+
+/* ================= BUTTONS ================= */
+.button.btn-primary {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-background-radius: 12;
+    -fx-padding: 12 18;
+    -fx-min-height: 50;
+}
+.button.btn-primary:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.button.btn-primary-small {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 10;
+    -fx-padding: 8 14;
+    -fx-min-height: 36;
+}
+
+.button.btn-primary-small:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+
+.button.btn-secondary {
+    -fx-background-color: #e5e7eb;
+    -fx-text-fill: #111827;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+    -fx-padding: 10 18;
+    -fx-min-height: 42;
+}
+.button.btn-secondary:hover {
+    -fx-background-color: #d1d5db;
+}
+
+.button.btn-secondary-small {
+    -fx-background-color: #e5e7eb;
+    -fx-text-fill: #111827;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-background-radius: 10;
+    -fx-padding: 6 12;
+    -fx-min-height: 30;
+}
+.button.btn-secondary-small:hover {
+    -fx-background-color: #d1d5db;
+}
+
+/* ================= MONTH TOGGLE BUTTONS (Periodični izvještaj) ================= */
+.toggle-button.month-btn {
+    -fx-background-color: #e5e7eb;
+    -fx-text-fill: #111827;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1.5;
+
+    -fx-padding: 8 10;
+    -fx-min-height: 38;
+}
+
+.toggle-button.month-btn:hover {
+    -fx-background-color: #d1d5db;
+}
+
+/* SELECTED */
+.toggle-button.month-btn:selected {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+
+    -fx-border-color: #1d4ed8;
+    -fx-border-width: 3;
+
+    -fx-effect: dropshadow(gaussian, rgba(37,99,235,0.55), 14, 0.30, 0, 0);
+}
+
+/* SELECTED + HOVER */
+.toggle-button.month-btn:selected:hover {
+    -fx-background-color: #1d4ed8;
+}
+/* DISABLED */
+.toggle-button.month-btn:disabled {
+    -fx-opacity: 1.0;              /* da ne izgleda "isprano" čudno */
+    -fx-background-color: #eef2f7; /* svjetlo sivo */
+    -fx-text-fill: #9ca3af;        /* sivi tekst */
+    -fx-border-color: #e5e7eb;
+    -fx-effect: none;
+}
+
+.month-info {
+    -fx-text-fill: #1d4ed8;      /* blago plava */
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+.button.btn-lifetime {
+    -fx-background-color: #16a34a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-padding: 10 14;
+    -fx-min-height: 40;
+}
+.button.btn-lifetime:hover {
+    -fx-background-color: #15803d;
+}
+.button.btn-lifetime:disabled {
+    -fx-background-color: #d1d5db;
+    -fx-text-fill: #6b7280;
+    -fx-opacity: 1.0;
+}
+
+
+/* DISABLED + SELECTED (najbitnije!) */
+.toggle-button.month-btn:disabled:selected {
+    -fx-opacity: 1.0;
+    -fx-background-color: #eef2f7; /* ostaje sivo, NE plavo */
+    -fx-text-fill: #9ca3af;
+    -fx-border-color: #e5e7eb;
+    -fx-border-width: 1.5;
+    -fx-effect: none;
+}
+
+/* ================= YEAR TOGGLE BUTTONS ================= */
+.toggle-button.year-btn {
+    -fx-background-color: #e5e7eb;
+    -fx-text-fill: #111827;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1.5;
+
+    -fx-padding: 6 10;
+    -fx-min-height: 34;
+    -fx-cursor: hand;
+}
+
+.toggle-button.year-btn:hover {
+    -fx-background-color: #d1d5db;
+}
+
+.toggle-button.year-btn:selected {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+
+    -fx-border-color: #1d4ed8;
+    -fx-border-width: 3;
+
+    -fx-effect: dropshadow(gaussian, rgba(37,99,235,0.45), 12, 0.28, 0, 0);
+}
+
+.toggle-button.year-btn:selected:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+/* ================= DISABLED PANES ================= */
+.grid-pane:disabled,
+.vbox:disabled,
+.hbox:disabled {
+    -fx-opacity: 0.55;
+}
+
+/* ================= STATUS ================= */
+.status {
+    -fx-padding: 5 12;
+    -fx-background-radius: 999;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.status.info {
+    -fx-background-color: #e0e7ff;
+    -fx-text-fill: #3730a3;
+}
+
+.status.success {
+    -fx-background-color: #dcfce7;
+    -fx-text-fill: #166534;
+}
+
+.status.error {
+    -fx-background-color: #fee2e2;
+    -fx-text-fill: #991b1b;
+}
+
+/* ================= LOG (RichTextFX InlineCssTextArea) ================= */
+.log-rt {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-color: #e5e7eb;
+    -fx-padding: 0;
+}
+
+.log-rt .content {
+    -fx-background-color: #020617;
+    -fx-background-radius: 14;
+    -fx-padding: 10; /* single source of truth */
+}
+
+.log-rt .paragraph-text {
+    -fx-fill: #e5e7eb;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+}
+
+.log-rt .caret {
+    -fx-stroke: #e5e7eb;
+}
+
+.log-rt .scroll-bar:vertical .thumb {
+    -fx-background-radius: 999;
+}
+
+.log-rt .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+/* ================= FOOTER ================= */
+.footer-text {
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 11px;
+}
